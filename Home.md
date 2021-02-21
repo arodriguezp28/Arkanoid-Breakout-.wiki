@@ -11,3 +11,7 @@ Y por otro lado se encuentra la línea que hará que al colisionar con la últim
 ***
 
 ![](https://github.com/arodriguezp28/Arkanoid-Breakout-/blob/master/Capturas/Juego.PNG)
+
+***
+## Una pequeña implementación en el juego
+_**Es posible poner los bloques que se desee, puede tener 1 o puede tener los que se quiera, solo tienes que escribir el numero de bloques arriba, y pulsar el botón. (UNA RECOMENDACIÓN, NO PONER MÁS DE 80, EN ESE CASO EL JUEGO AL PRINCIPIO IRÁ LENTO)**_
