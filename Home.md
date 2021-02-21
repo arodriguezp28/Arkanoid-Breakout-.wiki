@@ -10,4 +10,4 @@ Y por otro lado se encuentra la línea que hará que al colisionar con la últim
 
 ***
 
-
+![](https://github.com/arodriguezp28/Arkanoid-Breakout-/blob/master/Capturas/Juego.PNG)
